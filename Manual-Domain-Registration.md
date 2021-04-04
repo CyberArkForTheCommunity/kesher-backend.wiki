@@ -5,11 +5,11 @@ https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/domain-register.html
 And below you can find the steps we took to create the dev domain. 
 It is highly recommended that you read the aws documentation to get all the details BEFORE you go through with the registration.
 
-A few noted: 
+## A few notes: 
 * This costs 12$/yr
 * After you register the domain name, you cannot change it.
 
-Registration steps:
+## Registration steps:
 1. open the AWS console, go to the Route 53 page.
 1. click on "Register Domain" (You might need to open the side bar, depends on your view)
 1. select the top level domain name, we used .com which is one of the cheapest (12$/yr)
