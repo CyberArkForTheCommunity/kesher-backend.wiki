@@ -1,1 +1,18 @@
-We are using 
+We are using SES to deliver and receive email messages to users. 
+using SES this way requires ownership of a registered domain name which is deployed in the global stack. see [Kesher Global Stack wiki](https://github.com/CyberArkForTheCommunity/kesher-backend/wiki/Kesher-Global-Stack) for more info.
+
+A few notes about SES:
+
+1. To avoid spamming and abuse, all accounts are defaulted to a "sandbox" mode. this means that you can:
+* Send a maximum of 200 messages per 24-hour period.
+* Only email verified addresses.
+* Only email FROM verified addresses (should be ok since we're using our route 53 domain).
+* You can send a maximum of 1 message per second (We need to make sure its ok in our lambdas).
+
+If we want to get out of the sandbox, we need to go through some procedure which is described here:
+https://docs.aws.amazon.com/ses/latest/DeveloperGuide/request-production-access.html
+
+we will try to automate this, but i'm guessing it will defeat the anti-spam intended, so may be a little tricky.
+the worst case is that users will need to verify their email addresses.
+
+2. We are required to register (purchase) a domain name. 
