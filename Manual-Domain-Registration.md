@@ -27,5 +27,7 @@ It is highly recommended that you read the aws documentation to get all the deta
 1. You should get a success message telling you that "If any additional payment-related steps are required, your billing contact will receive further instructions in an email.", but generally you are done.
 1. Click on "Go to domains" where you will see your newly purchased domain with a "Domain registration in progress" 
 
-
+## Troubleshooting
+* If your domain registration is stuck at "Domain registration in progress: To finish registering your domain, you must verify your payment" see this: https://forums.aws.amazon.com/thread.jspa?threadID=261920
+* 
 
