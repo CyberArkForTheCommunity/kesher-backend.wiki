@@ -10,4 +10,4 @@ Deploy by running:
 `./deploy-global.py`
 
 A registered domain name is required to send and receive email with the SES (simple email service).
-See Email services wiki for more info
+See [Kesher Email Services wiki](https://github.com/CyberArkForTheCommunity/kesher-backend/wiki/Kesher-Email-Services) for more info.
