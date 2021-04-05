@@ -16,3 +16,5 @@ we will try to automate this, but i'm guessing it will defeat the anti-spam inte
 the worst case is that users will need to verify their email addresses.
 
 2. We are required to register (purchase) a domain name. 
+
+3. If you want to eliminate the requirement of email verification, you can ["Move out of the sandbox"](https://docs.aws.amazon.com/ses/latest/DeveloperGuide/request-production-access.html), but this is a procedure which meaning is that you move your account into production
