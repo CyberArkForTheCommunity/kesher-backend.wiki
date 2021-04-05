@@ -5,4 +5,4 @@
 1. On the next page, click "User Route 53"
 1. Make sure "Email Receiving Record" is checked (everything should be checked here)
 1. Click on verify
-1. TODO - complete this
+1. This can take up to a few minutes to complete 
